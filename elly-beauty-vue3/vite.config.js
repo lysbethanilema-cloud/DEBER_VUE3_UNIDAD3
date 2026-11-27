@@ -5,6 +5,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  base: '/DEBER_VUE3_UNIDAD3',
   plugins: [
     vue(),
     vueDevTools(),
@@ -19,17 +20,17 @@ export default defineConfig({
         theme_color: '#d63384',
         background_color: '#ffffff',
         display: 'standalone',
-        start_url: '/',
-        scope: '/',
+        start_url: '/DEBER_VUE3_UNIDAD3',
+        scope: '/DEBER_VUE3_UNIDAD3',
 
         icons: [
           {
-            src: '/icon-192.png',
+            src: '/DEBER_VUE3_UNIDAD3/icon-192.png',
             sizes: '192x192',
             type: 'image/png'
           },
           {
-            src: '/icon-512.png',
+            src: '/DEBER_VUE3_UNIDAD3/icon-512.png',
             sizes: '512x512',
             type: 'image/png'
           }
